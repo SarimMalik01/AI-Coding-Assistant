@@ -1,0 +1,960 @@
+[
+  {
+    "id": "6d83ec6ec062d52863a150b4c25e4a0d",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "VariableDeclarator",
+    "start": {
+      "line": 1,
+      "column": 6
+    },
+    "end": {
+      "line": 1,
+      "column": 34
+    },
+    "ancestors": [
+      "Program",
+      "VariableDeclaration"
+    ],
+    "scopeVars": [
+      "express",
+      "app",
+      "fs",
+      "calculateChecksum"
+    ],
+    "references": [
+      "express",
+      "require",
+      "app",
+      "express",
+      "fs",
+      "require",
+      "app"
+    ],
+    "codeSnippet": "express = require('express')",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": []
+  },
+  {
+    "id": "f141e6b2fcbab7b067b3c1d366956fad",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "CallExpression",
+    "start": {
+      "line": 1,
+      "column": 16
+    },
+    "end": {
+      "line": 1,
+      "column": 34
+    },
+    "ancestors": [
+      "Program",
+      "VariableDeclaration",
+      "VariableDeclarator"
+    ],
+    "scopeVars": [
+      "express",
+      "app",
+      "fs",
+      "calculateChecksum"
+    ],
+    "references": [
+      "express",
+      "require",
+      "app",
+      "express",
+      "fs",
+      "require",
+      "app"
+    ],
+    "codeSnippet": "require('express')",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": []
+  },
+  {
+    "id": "65c531f141e5d1f3831674593dfcf21a",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "VariableDeclarator",
+    "start": {
+      "line": 2,
+      "column": 6
+    },
+    "end": {
+      "line": 2,
+      "column": 21
+    },
+    "ancestors": [
+      "Program",
+      "VariableDeclaration"
+    ],
+    "scopeVars": [
+      "express",
+      "app",
+      "fs",
+      "calculateChecksum"
+    ],
+    "references": [
+      "express",
+      "require",
+      "app",
+      "express",
+      "fs",
+      "require",
+      "app"
+    ],
+    "codeSnippet": "app = express()",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": []
+  },
+  {
+    "id": "18910da3cd84d81bf91e50ee4c4fffce",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "CallExpression",
+    "start": {
+      "line": 2,
+      "column": 12
+    },
+    "end": {
+      "line": 2,
+      "column": 21
+    },
+    "ancestors": [
+      "Program",
+      "VariableDeclaration",
+      "VariableDeclarator"
+    ],
+    "scopeVars": [
+      "express",
+      "app",
+      "fs",
+      "calculateChecksum"
+    ],
+    "references": [
+      "express",
+      "require",
+      "app",
+      "express",
+      "fs",
+      "require",
+      "app"
+    ],
+    "codeSnippet": "express()",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": []
+  },
+  {
+    "id": "d17b266fbceb2d05f4a0f152628f8547",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "VariableDeclarator",
+    "start": {
+      "line": 3,
+      "column": 6
+    },
+    "end": {
+      "line": 3,
+      "column": 24
+    },
+    "ancestors": [
+      "Program",
+      "VariableDeclaration"
+    ],
+    "scopeVars": [
+      "express",
+      "app",
+      "fs",
+      "calculateChecksum"
+    ],
+    "references": [
+      "express",
+      "require",
+      "app",
+      "express",
+      "fs",
+      "require",
+      "app"
+    ],
+    "codeSnippet": "fs = require('fs')",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": []
+  },
+  {
+    "id": "320afff4fda466a3728c25bfd2a2168b",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "CallExpression",
+    "start": {
+      "line": 3,
+      "column": 11
+    },
+    "end": {
+      "line": 3,
+      "column": 24
+    },
+    "ancestors": [
+      "Program",
+      "VariableDeclaration",
+      "VariableDeclarator"
+    ],
+    "scopeVars": [
+      "express",
+      "app",
+      "fs",
+      "calculateChecksum"
+    ],
+    "references": [
+      "express",
+      "require",
+      "app",
+      "express",
+      "fs",
+      "require",
+      "app"
+    ],
+    "codeSnippet": "require('fs')",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": []
+  },
+  {
+    "id": "b51bef8aa445ee0abc6fe61a40516868",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "ExpressionStatement",
+    "start": {
+      "line": 6,
+      "column": 0
+    },
+    "end": {
+      "line": 16,
+      "column": 3
+    },
+    "ancestors": [
+      "Program"
+    ],
+    "scopeVars": [
+      "express",
+      "app",
+      "fs",
+      "calculateChecksum"
+    ],
+    "references": [
+      "express",
+      "require",
+      "app",
+      "express",
+      "fs",
+      "require",
+      "app"
+    ],
+    "codeSnippet": "app.post('/api/profile/:id', (req, res) => {\r\n    // Untrusted input from URL parameter and request body\r\n    const userId = req.params.id;\r\n    const data = req.body.settings;\r\n\r\n    // 2. Security Sink (Filesystem Access)\r\n    // Vulnerability: Potential path traversal if userId is not sanitized\r\n    fs.writeFileSync(`./users/${userId}.json`, data, 'utf8');\r\n\r\n    res.status(200).send(\"Profile updated.\");\r\n});",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 9,
+      "hasSideEffects": true
+    },
+    "callees": [
+      "app.post",
+      "fs.writeFileSync",
+      "res.status"
+    ]
+  },
+  {
+    "id": "5be681d2c136378725565477cb1e1117",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "CallExpression",
+    "start": {
+      "line": 6,
+      "column": 0
+    },
+    "end": {
+      "line": 16,
+      "column": 2
+    },
+    "ancestors": [
+      "Program",
+      "ExpressionStatement"
+    ],
+    "scopeVars": [
+      "express",
+      "app",
+      "fs",
+      "calculateChecksum"
+    ],
+    "references": [
+      "express",
+      "require",
+      "app",
+      "express",
+      "fs",
+      "require",
+      "app"
+    ],
+    "codeSnippet": "app.post('/api/profile/:id', (req, res) => {\r\n    // Untrusted input from URL parameter and request body\r\n    const userId = req.params.id;\r\n    const data = req.body.settings;\r\n\r\n    // 2. Security Sink (Filesystem Access)\r\n    // Vulnerability: Potential path traversal if userId is not sanitized\r\n    fs.writeFileSync(`./users/${userId}.json`, data, 'utf8');\r\n\r\n    res.status(200).send(\"Profile updated.\");\r\n})",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 9,
+      "hasSideEffects": true
+    },
+    "callees": [
+      "app.post",
+      "fs.writeFileSync",
+      "res.status"
+    ]
+  },
+  {
+    "id": "dd33a5d053ea81d8388acaea5b965220",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "VariableDeclarator",
+    "start": {
+      "line": 8,
+      "column": 10
+    },
+    "end": {
+      "line": 8,
+      "column": 32
+    },
+    "ancestors": [
+      "Program",
+      "ExpressionStatement",
+      "CallExpression",
+      "ArrowFunctionExpression",
+      "BlockStatement",
+      "VariableDeclaration"
+    ],
+    "scopeVars": [
+      "req",
+      "res",
+      "userId",
+      "data"
+    ],
+    "references": [
+      "userId",
+      "req",
+      "data",
+      "req",
+      "fs",
+      "userId",
+      "data",
+      "res"
+    ],
+    "codeSnippet": "userId = req.params.id",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": []
+  },
+  {
+    "id": "0feeef77e5fd790c4c3603f6ef8dabc1",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "VariableDeclarator",
+    "start": {
+      "line": 9,
+      "column": 10
+    },
+    "end": {
+      "line": 9,
+      "column": 34
+    },
+    "ancestors": [
+      "Program",
+      "ExpressionStatement",
+      "CallExpression",
+      "ArrowFunctionExpression",
+      "BlockStatement",
+      "VariableDeclaration"
+    ],
+    "scopeVars": [
+      "req",
+      "res",
+      "userId",
+      "data"
+    ],
+    "references": [
+      "userId",
+      "req",
+      "data",
+      "req",
+      "fs",
+      "userId",
+      "data",
+      "res"
+    ],
+    "codeSnippet": "data = req.body.settings",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": []
+  },
+  {
+    "id": "bb3caf7e0ffc6d424da61825c9229a30",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "ExpressionStatement",
+    "start": {
+      "line": 13,
+      "column": 4
+    },
+    "end": {
+      "line": 13,
+      "column": 61
+    },
+    "ancestors": [
+      "Program",
+      "ExpressionStatement",
+      "CallExpression",
+      "ArrowFunctionExpression",
+      "BlockStatement"
+    ],
+    "scopeVars": [
+      "req",
+      "res",
+      "userId",
+      "data"
+    ],
+    "references": [
+      "userId",
+      "req",
+      "data",
+      "req",
+      "fs",
+      "userId",
+      "data",
+      "res"
+    ],
+    "codeSnippet": "fs.writeFileSync(`./users/${userId}.json`, data, 'utf8');",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": true
+    },
+    "callees": [
+      "fs.writeFileSync"
+    ]
+  },
+  {
+    "id": "4150c8224e19b6dda4dd0e44d48d3a40",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "CallExpression",
+    "start": {
+      "line": 13,
+      "column": 4
+    },
+    "end": {
+      "line": 13,
+      "column": 60
+    },
+    "ancestors": [
+      "Program",
+      "ExpressionStatement",
+      "CallExpression",
+      "ArrowFunctionExpression",
+      "BlockStatement",
+      "ExpressionStatement"
+    ],
+    "scopeVars": [
+      "req",
+      "res",
+      "userId",
+      "data"
+    ],
+    "references": [
+      "userId",
+      "req",
+      "data",
+      "req",
+      "fs",
+      "userId",
+      "data",
+      "res"
+    ],
+    "codeSnippet": "fs.writeFileSync(`./users/${userId}.json`, data, 'utf8')",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": true
+    },
+    "callees": [
+      "fs.writeFileSync"
+    ]
+  },
+  {
+    "id": "d76f8fe9e916c0b16c000b7d2127cf70",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "ExpressionStatement",
+    "start": {
+      "line": 15,
+      "column": 4
+    },
+    "end": {
+      "line": 15,
+      "column": 45
+    },
+    "ancestors": [
+      "Program",
+      "ExpressionStatement",
+      "CallExpression",
+      "ArrowFunctionExpression",
+      "BlockStatement"
+    ],
+    "scopeVars": [
+      "req",
+      "res",
+      "userId",
+      "data"
+    ],
+    "references": [
+      "userId",
+      "req",
+      "data",
+      "req",
+      "fs",
+      "userId",
+      "data",
+      "res"
+    ],
+    "codeSnippet": "res.status(200).send(\"Profile updated.\");",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": [
+      "res.status"
+    ]
+  },
+  {
+    "id": "9ae2b1016c7e0d27373d71639ec1c03e",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "CallExpression",
+    "start": {
+      "line": 15,
+      "column": 4
+    },
+    "end": {
+      "line": 15,
+      "column": 44
+    },
+    "ancestors": [
+      "Program",
+      "ExpressionStatement",
+      "CallExpression",
+      "ArrowFunctionExpression",
+      "BlockStatement",
+      "ExpressionStatement"
+    ],
+    "scopeVars": [
+      "req",
+      "res",
+      "userId",
+      "data"
+    ],
+    "references": [
+      "userId",
+      "req",
+      "data",
+      "req",
+      "fs",
+      "userId",
+      "data",
+      "res"
+    ],
+    "codeSnippet": "res.status(200).send(\"Profile updated.\")",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": [
+      "res.status"
+    ]
+  },
+  {
+    "id": "f99180b7fad741a98e301202e926d2b6",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "CallExpression",
+    "start": {
+      "line": 15,
+      "column": 4
+    },
+    "end": {
+      "line": 15,
+      "column": 19
+    },
+    "ancestors": [
+      "Program",
+      "ExpressionStatement",
+      "CallExpression",
+      "ArrowFunctionExpression",
+      "BlockStatement",
+      "ExpressionStatement",
+      "CallExpression",
+      "MemberExpression"
+    ],
+    "scopeVars": [
+      "req",
+      "res",
+      "userId",
+      "data"
+    ],
+    "references": [
+      "userId",
+      "req",
+      "data",
+      "req",
+      "fs",
+      "userId",
+      "data",
+      "res"
+    ],
+    "codeSnippet": "res.status(200)",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": [
+      "res.status"
+    ]
+  },
+  {
+    "id": "313d5b2acf56b3b70a00d6636951f0ba",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "FunctionDeclaration",
+    "start": {
+      "line": 19,
+      "column": 0
+    },
+    "end": {
+      "line": 28,
+      "column": 1
+    },
+    "ancestors": [
+      "Program"
+    ],
+    "scopeVars": [
+      "arguments",
+      "payload",
+      "sum"
+    ],
+    "references": [
+      "payload",
+      "console",
+      "sum",
+      "sum"
+    ],
+    "codeSnippet": "function calculateChecksum(payload) {\r\n    if (!payload) return 0;\r\n    // Side effect: console.log\r\n    console.log(\"Calculating checksum...\");\r\n    let sum = 0;\r\n    for (let i = 0; i < payload.length; i++) {\r\n        sum += payload.charCodeAt(i);\r\n    }\r\n    return sum;\r\n}",
+    "metrics": {
+      "complexity": 3,
+      "params": 1,
+      "linesOfCode": 10,
+      "hasSideEffects": true
+    },
+    "callees": [
+      "console.log",
+      "payload.charCodeAt"
+    ]
+  },
+  {
+    "id": "88874e8194a73d69325afaef877bff0f",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "ExpressionStatement",
+    "start": {
+      "line": 22,
+      "column": 4
+    },
+    "end": {
+      "line": 22,
+      "column": 43
+    },
+    "ancestors": [
+      "Program",
+      "FunctionDeclaration",
+      "BlockStatement"
+    ],
+    "scopeVars": [
+      "arguments",
+      "payload",
+      "sum"
+    ],
+    "references": [
+      "payload",
+      "console",
+      "sum",
+      "sum"
+    ],
+    "codeSnippet": "console.log(\"Calculating checksum...\");",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": true
+    },
+    "callees": [
+      "console.log"
+    ]
+  },
+  {
+    "id": "0afed047bc1e9e3711ec7146aee34833",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "CallExpression",
+    "start": {
+      "line": 22,
+      "column": 4
+    },
+    "end": {
+      "line": 22,
+      "column": 42
+    },
+    "ancestors": [
+      "Program",
+      "FunctionDeclaration",
+      "BlockStatement",
+      "ExpressionStatement"
+    ],
+    "scopeVars": [
+      "arguments",
+      "payload",
+      "sum"
+    ],
+    "references": [
+      "payload",
+      "console",
+      "sum",
+      "sum"
+    ],
+    "codeSnippet": "console.log(\"Calculating checksum...\")",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": true
+    },
+    "callees": [
+      "console.log"
+    ]
+  },
+  {
+    "id": "46994132b969120cb8cae14fb11e3054",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "VariableDeclarator",
+    "start": {
+      "line": 23,
+      "column": 8
+    },
+    "end": {
+      "line": 23,
+      "column": 15
+    },
+    "ancestors": [
+      "Program",
+      "FunctionDeclaration",
+      "BlockStatement",
+      "VariableDeclaration"
+    ],
+    "scopeVars": [
+      "arguments",
+      "payload",
+      "sum"
+    ],
+    "references": [
+      "payload",
+      "console",
+      "sum",
+      "sum"
+    ],
+    "codeSnippet": "sum = 0",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": []
+  },
+  {
+    "id": "9ac84086e0d8083d5eeb4c3c0ee396b6",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "ForStatement",
+    "start": {
+      "line": 24,
+      "column": 4
+    },
+    "end": {
+      "line": 26,
+      "column": 5
+    },
+    "ancestors": [
+      "Program",
+      "FunctionDeclaration",
+      "BlockStatement"
+    ],
+    "scopeVars": [
+      "i"
+    ],
+    "references": [
+      "i",
+      "i",
+      "payload",
+      "i"
+    ],
+    "codeSnippet": "for (let i = 0; i < payload.length; i++) {\r\n        sum += payload.charCodeAt(i);\r\n    }",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 3,
+      "hasSideEffects": false
+    },
+    "callees": [
+      "payload.charCodeAt"
+    ]
+  },
+  {
+    "id": "ceba3bcf8b829dac3d80176e7de54c15",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "VariableDeclarator",
+    "start": {
+      "line": 24,
+      "column": 13
+    },
+    "end": {
+      "line": 24,
+      "column": 18
+    },
+    "ancestors": [
+      "Program",
+      "FunctionDeclaration",
+      "BlockStatement",
+      "ForStatement",
+      "VariableDeclaration"
+    ],
+    "scopeVars": [
+      "i"
+    ],
+    "references": [
+      "i",
+      "i",
+      "payload",
+      "i"
+    ],
+    "codeSnippet": "i = 0",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": []
+  },
+  {
+    "id": "25bf341ff76a66c2abca2ec87cd07bcf",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "ExpressionStatement",
+    "start": {
+      "line": 25,
+      "column": 8
+    },
+    "end": {
+      "line": 25,
+      "column": 37
+    },
+    "ancestors": [
+      "Program",
+      "FunctionDeclaration",
+      "BlockStatement",
+      "ForStatement",
+      "BlockStatement"
+    ],
+    "scopeVars": [],
+    "references": [
+      "sum",
+      "payload",
+      "i"
+    ],
+    "codeSnippet": "sum += payload.charCodeAt(i);",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": [
+      "payload.charCodeAt"
+    ]
+  },
+  {
+    "id": "6ead1473a1b82acc20bfcc8bdc2bff53",
+    "file": "C:\\Users\\HP\\ai-code-review\\test-project\\test.js",
+    "nodeType": "CallExpression",
+    "start": {
+      "line": 25,
+      "column": 15
+    },
+    "end": {
+      "line": 25,
+      "column": 36
+    },
+    "ancestors": [
+      "Program",
+      "FunctionDeclaration",
+      "BlockStatement",
+      "ForStatement",
+      "BlockStatement",
+      "ExpressionStatement",
+      "AssignmentExpression"
+    ],
+    "scopeVars": [],
+    "references": [
+      "sum",
+      "payload",
+      "i"
+    ],
+    "codeSnippet": "payload.charCodeAt(i)",
+    "metrics": {
+      "complexity": 0,
+      "params": 0,
+      "linesOfCode": 1,
+      "hasSideEffects": false
+    },
+    "callees": [
+      "payload.charCodeAt"
+    ]
+  }
+]
