@@ -1,4 +1,4 @@
-# Deprecated: AI-Powered Code Analysis Assistant (Vector Embedding Architecture)
+# Deprecated: ODESSA (Vector Embedding Architecture)
 
 ## Overview
 
